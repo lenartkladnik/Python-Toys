@@ -1,0 +1,7 @@
+requests
+geocoder
+geopy
+pillow
+cairosvg
+keyboard
+opencv-python
